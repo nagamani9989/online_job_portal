@@ -1,0 +1,44 @@
+/* ResumeForm.css */
+
+.resume-form {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+  }
+  
+  .resume-form label {
+    display: block;
+    margin-bottom: 5px;
+  }
+  
+  .resume-form input[type="text"],
+  .resume-form input[type="email"],
+  .resume-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; /* Ensure padding is included in the width */
+  }
+  
+  .resume-form textarea {
+    height: 100px; /* Set a fixed height for textareas */
+  }
+  
+  .resume-form button[type="submit"] {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .resume-form .message {
+    margin-top: 10px;
+  }
+  
